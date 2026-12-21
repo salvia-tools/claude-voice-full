@@ -1,0 +1,4 @@
+# Windows の git は既定で改行を CRLF に変える。パッチの適用とハッシュの照合が壊れるので LF に固定する
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.wav binary

@@ -1,0 +1,61 @@
+{
+  "irodori": {
+    "directory": "Irodori-TTS",
+    "python": "3.10",
+    "check": "import torch, irodori_tts",
+    "gb": 8,
+    "minutes": "5〜20",
+    "venv": ".venv",
+    "repository": "https://github.com/Aratako/Irodori-TTS.git",
+    "commit": "eaf74d6a19138f743acb5b71a445fd25a57db987",
+    "variable": "IRODORI_DIR"
+  },
+  "irodori-v41": {
+    "directory": "Irodori-TTS-v41",
+    "python": "3.10",
+    "check": "import torch, irodori_tts",
+    "gb": 8,
+    "minutes": "5〜20",
+    "venv": ".venv",
+    "repository": "https://github.com/Aratako/Irodori-TTS.git",
+    "commit": "382205679ebc32295b7d1bfb329327d04c8f4eed",
+    "variable": "IRODORI_V41_DIR"
+  },
+  "sbv2": {
+    "directory": "Style-Bert-VITS2",
+    "python": "3.12",
+    "check": "import pyworld, accelerate, alkana, numba, inflect, numpy, scipy, soundfile, loguru, pydantic, onnxruntime, transformers, safetensors, huggingface_hub, pyopenjtalk, num2words, cn2an, jieba, pypinyin, g2p_en; from style_bert_vits2.nlp import bert_models; from style_bert_vits2 import constants; import torch; from style_bert_vits2.tts_model import TTSModel; from style_bert_vits2.nlp.japanese.g2p import g2p",
+    "gb": 6,
+    "minutes": "5〜20",
+    "venv": "venv",
+    "repository": "https://github.com/litagin02/Style-Bert-VITS2.git",
+    "commit": "66de777e06392c0f313600be03c43ef96658b244",
+    "variable": "SBV2_DIR"
+  },
+  "kitten": {
+    "directory": "kitten-tts",
+    "python": "3.11",
+    "check": "import kittenml, misaki.ja, pyopenjtalk, onnxruntime, fugashi, unidic_lite",
+    "gb": 2,
+    "minutes": "5〜20",
+    "venv": ".venv",
+    "variable": "KITTEN_DIR"
+  },
+  "stt": {
+    "directory": "stt",
+    "python": "3.13",
+    "check": "import faster_whisper, onnxruntime, sounddevice, pyperclip, torch",
+    "gb": 8,
+    "minutes": "5〜20",
+    "venv": ".venv"
+  },
+  "voicevox": {
+    "directory": "voicevox",
+    "python": "3.10",
+    "check": "import voicevox_core",
+    "gb": 0.3,
+    "minutes": "1〜3",
+    "venv": ".venv",
+    "variable": "VOICEVOX_DIR"
+  }
+}

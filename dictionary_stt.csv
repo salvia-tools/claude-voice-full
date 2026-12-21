@@ -1,0 +1,130 @@
+# 音声入力の聞き間違い専用辞書。読み上げには使いません。
+# 聞こえた形,正しい表記。共通辞書より優先し、同じ聞こえ方は最初の行を使います。
+# 表記の順番が認識ヒントの優先順です。よく使う固有名詞を先に置いてください。
+reading,written
+クロードコード,Claude Code
+クロードコート,Claude Code
+クラウドコード,Claude Code
+クロード,Claude
+コーデックス,Codex
+defi,Dify
+ディファイ,Dify
+ディフィー,Dify
+クリップティーティーエス,ClipTTS
+クリップTTS,ClipTTS
+マイクエスティーティー,micSTT
+マイクSTT,micSTT
+コンフィーユーアイ,ComfyUI
+コンフィUI,ComfyUI
+ブレンダー,Blender
+ユニティ,Unity
+スラック,Slack
+ギットハブ,GitHub
+ギットラブ,GitLab
+ドッカー,Docker
+リナックス,Linux
+ウブントゥ,Ubuntu
+ウィンドウズ,Windows
+パイソン,Python
+ジェミニ,Gemini
+チャットジーピーティー,ChatGPT
+
+# 略語。dictionary.csv では拡張子 (.json 等) が先にあって使われないので、ここに書く
+ジェイソン,JSON
+エイチティーエムエル,HTML
+シーエスエス,CSS
+ピーディーエフ,PDF
+エスブイジー,SVG
+ジェイペグ,JPEG
+エヌビディア,NVIDIA
+オープンシーブイ,OpenCV
+
+# 置き換えを止める語。普通の言葉なのに dictionary.csv で略語 (CLIP 等) になるのを防ぐ
+クリップ,クリップ
+キャプチャ,キャプチャ
+ポップ,ポップ
+ハック,ハック
+ガン,ガン
+レスト,レスト
+ナット,ナット
+シップ,シップ
+ザップ,ザップ
+マイム,マイム
+
+コーテックス,Codex
+クラウドボイス,claude-voice
+Clode,Claude
+huyuan,Hunyuan
+ローカルLAV,ローカルLLM
+ローカルエレーレイ,ローカルLLM
+コンデキスト,コンテキスト
+キーワインド,キーバインド
+プラートフオーム,プラットフォーム
+ローブイラムモード,low-vramモード
+ローブイラム,low-vram
+ノービスピーク,no-speak
+スーバーキート,Superキーと
+スーバーキー,Superキー
+効き間違い,聞き間違い
+
+# ゲーム開発の語
+アンリアルエンジン,Unreal Engine
+フォトンクラウド,Photon Cloud
+エムユーエヌ,MUN
+ストリックス,Strix
+ストリクス,Strix
+
+ターポ,turbo
+端抹,端末
+ロープイラム,low-vram
+low-vam,low-vram
+辞証,辞書
+ゴジー,誤字
+読わない,読まない
+読ったり,読んだり
+モデリア,モデルや
+クラウドコート,Claude Code
+クラウドコードボイス,claude-voice
+クロードボイズ,claude-voice
+ディリクトイ,ディレクトリ
+検償,検証
+サミナリ,サマリー
+スマートアップコントロール,スマートアプリコントロール
+スマータラプリコントレール,スマートアプリコントロール
+スマットアプレコントろーラー,スマートアプリコントロール
+仕こと,仕事
+修成,修正
+うざわざ,わざわざ
+ハイフンハイフン,--
+ハイブンハイボース,--voice 
+ボーイス,ボイス
+ロークラル,ローカル
+タービナル,ターミナル
+クーヴェン,Qwen
+クーベン,Qwen
+クーウェン,Qwen
+クーエン,Qwen
+COMFUI,ComfyUI
+夜間バッジ,夜間バッチ
+素晩しい,素晴らしい
+早し始め,話し始め
+XBook Max,Xのブックマーク
+
+# 音声モデルの名前と聞き間違い
+ボイスボックス,VOICEVOX
+ボイスVOX,VOICEVOX
+企両,企業
+リポジトル,リポジトリ
+いたざら,いたずら
+ネモ,Nemo
+ボイスネモ,Nemo
+
+# 声の名前の聞き間違い
+Stylebit Part2,Style-Bert-VITS2
+StyleBit Part 2,Style-Bert-VITS2
+Style Bart Bit 2,Style-Bert-VITS2
+Kittun,Kitten
+CURM,calm
+カーマ,calm
+StyleBitBird2,Style-Bert-VITS2
+STYLE BIRTBIT2,Style-Bert-VITS2

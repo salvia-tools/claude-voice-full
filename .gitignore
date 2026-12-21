@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+*.log.1
+*.partial/
+# 検証の報告 (自分の環境の情報が入る)
+/report/
+# 置き場所をこのフォルダにしたときの実行環境とモデル (voice_claude/envs/ は同梱物なので対象外)
+/envs/
+/models/

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# 起動の処理は両ＯＳ共通の Python に置く。
+set -euo pipefail
+SELF="$(readlink -f "${BASH_SOURCE[0]}")"
+export PYTHONUTF8=1
+exec python3 "$(dirname "$SELF")/../voice_claude/launch.py" --codex "$@"

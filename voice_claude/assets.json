@@ -1,0 +1,932 @@
+{
+  "files": {
+    "Aratako/Irodori-TTS-500M-v3/model.safetensors": {
+      "repo": "Aratako/Irodori-TTS-500M-v3",
+      "revision": "236c1e56591279fc24e3c1bf6609fc06e48dde28",
+      "path": "model.safetensors",
+      "size": 2048269748,
+      "sha256": "c4b8e7e982697664f829b7fb6bea307a25bd7ee013ad0d6114efc3e326acbd54",
+      "pickle": false
+    },
+    "Aratako/Semantic-DACVAE-Japanese-32dim/weights.pth": {
+      "repo": "Aratako/Semantic-DACVAE-Japanese-32dim",
+      "revision": "9830dbc3506fb8b69d11f9bb132b3d4015fbba95",
+      "path": "weights.pth",
+      "size": 429620065,
+      "sha256": "db120339c5ee7eca1912cdf29bc612b947a0808e69c3cebfb4936b45a762c1d5",
+      "pickle": true,
+      "reason": "Irodori の torch 2.10 の重みのみ読み込みの既定を使用する。固定ハッシュとの一致が必須。"
+    },
+    "sony/silentcipher/44_1_khz/73999_iteration/dec_c.ckpt": {
+      "repo": "sony/silentcipher",
+      "revision": "a1c4d021905e0dc5b24be5f68db5fc4dba410ee1",
+      "path": "44_1_khz/73999_iteration/dec_c.ckpt",
+      "size": 2008794,
+      "sha256": "c23b57635172b2fbd3a8531d15ba76b5885a10d0fe902ccb823c521c56041b33",
+      "pickle": true,
+      "reason": "Irodori の torch 2.10 の重みのみ読み込みの既定を使用する。固定ハッシュとの一致が必須。"
+    },
+    "sony/silentcipher/44_1_khz/73999_iteration/dec_m_0.ckpt": {
+      "repo": "sony/silentcipher",
+      "revision": "a1c4d021905e0dc5b24be5f68db5fc4dba410ee1",
+      "path": "44_1_khz/73999_iteration/dec_m_0.ckpt",
+      "size": 9554818,
+      "sha256": "829540c058270d29788f05294894d45bf436e44add0e1099422242ebb94b7088",
+      "pickle": true,
+      "reason": "Irodori の torch 2.10 の重みのみ読み込みの既定を使用する。固定ハッシュとの一致が必須。"
+    },
+    "sony/silentcipher/44_1_khz/73999_iteration/enc_c.ckpt": {
+      "repo": "sony/silentcipher",
+      "revision": "a1c4d021905e0dc5b24be5f68db5fc4dba410ee1",
+      "path": "44_1_khz/73999_iteration/enc_c.ckpt",
+      "size": 184765,
+      "sha256": "ff64f80d2391fdfc888e4103c499be4a2c958e59626587a1eab6db93204814c7",
+      "pickle": true,
+      "reason": "Irodori の torch 2.10 の重みのみ読み込みの既定を使用する。固定ハッシュとの一致が必須。"
+    },
+    "sony/silentcipher/44_1_khz/73999_iteration/hparams.yaml": {
+      "repo": "sony/silentcipher",
+      "revision": "a1c4d021905e0dc5b24be5f68db5fc4dba410ee1",
+      "path": "44_1_khz/73999_iteration/hparams.yaml",
+      "size": 1474,
+      "sha256": "27735fd4db0c00c29fef7af872ad1e5efe854e48d530a86c75beac2b87f09ce3",
+      "pickle": false
+    },
+    "llm-jp/llm-jp-3-150m/tokenizer.json": {
+      "repo": "llm-jp/llm-jp-3-150m",
+      "revision": "b112feef602fff752e4dac4c30af6a2c2fa41c7a",
+      "path": "tokenizer.json",
+      "size": 6416433,
+      "sha256": "955dc1fa623fab38cc92a3f4ee172423ae6d73201c4207569bfdf5626bc733f0",
+      "pickle": false
+    },
+    "llm-jp/llm-jp-3-150m/special_tokens_map.json": {
+      "repo": "llm-jp/llm-jp-3-150m",
+      "revision": "b112feef602fff752e4dac4c30af6a2c2fa41c7a",
+      "path": "special_tokens_map.json",
+      "size": 237,
+      "sha256": "f60631bdd138eb0c7db3d306fcf5e475a22d808fa2e2b2ad98cc32d17281194b",
+      "pickle": false
+    },
+    "llm-jp/llm-jp-3-150m/tokenizer_config.json": {
+      "repo": "llm-jp/llm-jp-3-150m",
+      "revision": "b112feef602fff752e4dac4c30af6a2c2fa41c7a",
+      "path": "tokenizer_config.json",
+      "size": 494,
+      "sha256": "1b457c73c2b6b683cbea24d883f7e5fa56fdd70b7cbf2fc8f42c0fd8de54c7a9",
+      "pickle": false
+    },
+    "不明/calm.wav": {
+      "repo": "不明",
+      "revision": "不明",
+      "path": "calm.wav",
+      "size": 453198,
+      "sha256": "c96b61c049e286f6120351a2217e93d008af54d324a032723dd1a3f7241ae314",
+      "pickle": false,
+      "bundled": "voices/calm.wav"
+    },
+    "不明/bright.wav": {
+      "repo": "不明",
+      "revision": "不明",
+      "path": "bright.wav",
+      "size": 384078,
+      "sha256": "d77440d498163d5d78c544691beb542dd79c18fddf97d8e9e74c3325f36f5d58",
+      "pickle": false,
+      "bundled": "voices/bright.wav"
+    },
+    "summerAIO/Irodori-TTS-v4.1-Small-SUN/model.safetensors": {
+      "repo": "summerAIO/Irodori-TTS-v4.1-Small-SUN",
+      "revision": "3669d12c47a90d7ec3d3157222f57ee43545ce25",
+      "path": "model.safetensors",
+      "size": 3064295596,
+      "sha256": "af9bbab351046c5320b71add301b425d367d9a2c6d6828f426ee3156cf785215",
+      "pickle": false
+    },
+    "sbintuitions/modernbert-ja-310m/special_tokens_map.json": {
+      "repo": "sbintuitions/modernbert-ja-310m",
+      "revision": "77675fc96a7e445e982e2ba90246b816efc74ec6",
+      "path": "special_tokens_map.json",
+      "size": 968,
+      "sha256": "30bf8256f9a1eb3287af2a9b7940465e29a38aad4a459a3e773bb3a14bd34c0f",
+      "pickle": false
+    },
+    "sbintuitions/modernbert-ja-310m/config.json": {
+      "repo": "sbintuitions/modernbert-ja-310m",
+      "revision": "77675fc96a7e445e982e2ba90246b816efc74ec6",
+      "path": "config.json",
+      "size": 1280,
+      "sha256": "baea06561ecc07e30f44701d1c9a9241ad8fa6cc936afe2100b44ba2b1479c0c",
+      "pickle": false
+    },
+    "sbintuitions/modernbert-ja-310m/tokenizer.json": {
+      "repo": "sbintuitions/modernbert-ja-310m",
+      "revision": "77675fc96a7e445e982e2ba90246b816efc74ec6",
+      "path": "tokenizer.json",
+      "size": 6724873,
+      "sha256": "0a94ac9a0a02c067bdef25b72ae9f4ee33f48f552e55988d444f6d25eeb1d062",
+      "pickle": false
+    },
+    "sbintuitions/modernbert-ja-310m/tokenizer_config.json": {
+      "repo": "sbintuitions/modernbert-ja-310m",
+      "revision": "77675fc96a7e445e982e2ba90246b816efc74ec6",
+      "path": "tokenizer_config.json",
+      "size": 3806,
+      "sha256": "fbab9c962596d0c493da0a6c10e3183d71e3705ea63c2d8e57a2678a65543246",
+      "pickle": false
+    },
+    "summerAIO/Irodori-TTS-v4.1-Small-LUNA/model.safetensors": {
+      "repo": "summerAIO/Irodori-TTS-v4.1-Small-LUNA",
+      "revision": "d596edb331cdba40e20e0eb46f5e4ada89b93907",
+      "path": "model.safetensors",
+      "size": 3093131788,
+      "sha256": "ebfd3414e32df83dec23e7499a4f8c6effd2f977369d474dd473d8be8a7ca115",
+      "pickle": false
+    },
+    "ku-nlp/deberta-v2-large-japanese-char-wwm/model.safetensors": {
+      "repo": "ku-nlp/deberta-v2-large-japanese-char-wwm",
+      "revision": "547b0e8b044fba3f9b84d0ab9f990440bd130c8b",
+      "path": "model.safetensors",
+      "size": 1318453704,
+      "sha256": "2630f547d018524a7b03506a42c700cbac49e29bdc441845b0615bfb3b5d74d2",
+      "pickle": false
+    },
+    "ku-nlp/deberta-v2-large-japanese-char-wwm/config.json": {
+      "repo": "ku-nlp/deberta-v2-large-japanese-char-wwm",
+      "revision": "547b0e8b044fba3f9b84d0ab9f990440bd130c8b",
+      "path": "config.json",
+      "size": 895,
+      "sha256": "8f387ab4c6b36e47c7071327c7a42099002781279b00a7e6a7fe88f3da237a3f",
+      "pickle": false
+    },
+    "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer.json": {
+      "repo": "ku-nlp/deberta-v2-large-japanese-char-wwm",
+      "revision": "547b0e8b044fba3f9b84d0ab9f990440bd130c8b",
+      "path": "tokenizer.json",
+      "size": 430981,
+      "sha256": "21a17e4d0032739e82dc60f155b4ae37e94519103e0d399657fdd249ec3e7905",
+      "pickle": false,
+      "url": "https://raw.githubusercontent.com/litagin02/Style-Bert-VITS2/66de777e06392c0f313600be03c43ef96658b244/bert/deberta-v2-large-japanese-char-wwm/tokenizer.json"
+    },
+    "ku-nlp/deberta-v2-large-japanese-char-wwm/vocab.txt": {
+      "repo": "ku-nlp/deberta-v2-large-japanese-char-wwm",
+      "revision": "547b0e8b044fba3f9b84d0ab9f990440bd130c8b",
+      "path": "vocab.txt",
+      "size": 88151,
+      "sha256": "902cbd7e218aaf23a72955533293ceac12fcc4e010ad98c0c14757b94ce7abb6",
+      "pickle": false
+    },
+    "ku-nlp/deberta-v2-large-japanese-char-wwm/special_tokens_map.json": {
+      "repo": "ku-nlp/deberta-v2-large-japanese-char-wwm",
+      "revision": "547b0e8b044fba3f9b84d0ab9f990440bd130c8b",
+      "path": "special_tokens_map.json",
+      "size": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "pickle": false
+    },
+    "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer_config.json": {
+      "repo": "ku-nlp/deberta-v2-large-japanese-char-wwm",
+      "revision": "547b0e8b044fba3f9b84d0ab9f990440bd130c8b",
+      "path": "tokenizer_config.json",
+      "size": 520,
+      "sha256": "1cc5203f09ecac12bb7a98a05cb9c2e39a9e37a113a7d85d12542ef29190583b",
+      "pickle": false
+    },
+    "litagin/sbv2_amitaro/amitaro/amitaro.safetensors": {
+      "repo": "litagin/sbv2_amitaro",
+      "revision": "f57b597148df51f302e033beb870aa7643e57d16",
+      "path": "amitaro/amitaro.safetensors",
+      "size": 251150980,
+      "sha256": "19725d9bfd9d4b4fb17072ed4d40e01f6cf89c22cd83c15e1cccbf3ddf6b81de",
+      "pickle": false
+    },
+    "litagin/sbv2_amitaro/amitaro/config.json": {
+      "repo": "litagin/sbv2_amitaro",
+      "revision": "f57b597148df51f302e033beb870aa7643e57d16",
+      "path": "amitaro/config.json",
+      "size": 2212,
+      "sha256": "25316058e28e197f9e2375ca77fe20665dce04905d6c269c44520a216ece9000",
+      "pickle": false
+    },
+    "litagin/sbv2_amitaro/amitaro/style_vectors.npy": {
+      "repo": "litagin/sbv2_amitaro",
+      "revision": "f57b597148df51f302e033beb870aa7643e57d16",
+      "path": "amitaro/style_vectors.npy",
+      "size": 5248,
+      "sha256": "f04b3d679982f11fd29da6ea27f93af86e5876b93aa4fbf910215ce145513cc9",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-F1-jp/jvnv-F1-jp_e160_s14000.safetensors": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-F1-jp/jvnv-F1-jp_e160_s14000.safetensors",
+      "size": 251150980,
+      "sha256": "a90fa6c9444d9235c9ec4db99daf7c5c6a21cc26ca141b4c48455d66a3257d01",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-F1-jp/config.json": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-F1-jp/config.json",
+      "size": 2141,
+      "sha256": "d310da5c1e9b095a833591b4bc07209631d6edece263da88e597aaf7f9984d3d",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-F1-jp/style_vectors.npy": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-F1-jp/style_vectors.npy",
+      "size": 7296,
+      "sha256": "1f959bb45ed0922efc31ff24e9147253814f42cb1d2d1e2bb10391a9df368489",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-F2-jp/jvnv-F2_e166_s20000.safetensors": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-F2-jp/jvnv-F2_e166_s20000.safetensors",
+      "size": 251150980,
+      "sha256": "f6289a6f30bb9795744815b9da764a3c8198b18652d9fddef82fff1e14f0e784",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-F2-jp/config.json": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-F2-jp/config.json",
+      "size": 2216,
+      "sha256": "b8aff1fcd9a17a744ce4b9e3e8dc066f2d7d8deb16e0adb09edbdeb569777286",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-F2-jp/style_vectors.npy": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-F2-jp/style_vectors.npy",
+      "size": 7296,
+      "sha256": "900f8cde3a336d12193fec7b7d8e6c5dc77b3a5d719a9be3f8598389cd88e643",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-M1-jp/jvnv-M1-jp_e158_s14000.safetensors": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-M1-jp/jvnv-M1-jp_e158_s14000.safetensors",
+      "size": 251150980,
+      "sha256": "0d86765f1fe08dbba74cd06283e96b6941b3f232329fabbba9c30e6edc27887a",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-M1-jp/config.json": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-M1-jp/config.json",
+      "size": 2141,
+      "sha256": "1a66da636d8a9f0eed4120c59cb1bf1077b819731cf2c960d799e87d383bc76c",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-M1-jp/style_vectors.npy": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-M1-jp/style_vectors.npy",
+      "size": 7296,
+      "sha256": "7a925435e8c1c9efc8fc8e90e690655ab9a7bae00a790892e13e936510d04f05",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-M2-jp/jvnv-M2-jp_e159_s17000.safetensors": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-M2-jp/jvnv-M2-jp_e159_s17000.safetensors",
+      "size": 251150980,
+      "sha256": "8245f39438076d36a3befd8aefb15c38830cef326c1f7c9d9c8e64b647645402",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-M2-jp/config.json": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-M2-jp/config.json",
+      "size": 2141,
+      "sha256": "6c14c32c69e92728ec29c5a8cda8d4938fd59c5d035896c8c4ff836887795835",
+      "pickle": false
+    },
+    "litagin/style_bert_vits2_jvnv/jvnv-M2-jp/style_vectors.npy": {
+      "repo": "litagin/style_bert_vits2_jvnv",
+      "revision": "205830ca1d49e666ddfbf2a755f0108e9cade4dd",
+      "path": "jvnv-M2-jp/style_vectors.npy",
+      "size": 7296,
+      "sha256": "c965bb63fa4a759d41a8a4a3649333125d6497ae8a705d81b7d5c5bd2854797c",
+      "pickle": false
+    },
+    "litagin/sbv2_koharune_ami/koharune-ami/koharune-ami.safetensors": {
+      "repo": "litagin/sbv2_koharune_ami",
+      "revision": "7af50fba79c52110046679eb5a0c8895afc5c584",
+      "path": "koharune-ami/koharune-ami.safetensors",
+      "size": 251150980,
+      "sha256": "980119e6660fc241b1c297016933f43240b3fc6203a9f511dd2f2dac74042991",
+      "pickle": false
+    },
+    "litagin/sbv2_koharune_ami/koharune-ami/config.json": {
+      "repo": "litagin/sbv2_koharune_ami",
+      "revision": "7af50fba79c52110046679eb5a0c8895afc5c584",
+      "path": "koharune-ami/config.json",
+      "size": 2333,
+      "sha256": "c997765ea15b4e668895f69adcedd40845dd21cd7ea9c4d4c1f6da53d9a0178e",
+      "pickle": false
+    },
+    "litagin/sbv2_koharune_ami/koharune-ami/style_vectors.npy": {
+      "repo": "litagin/sbv2_koharune_ami",
+      "revision": "7af50fba79c52110046679eb5a0c8895afc5c584",
+      "path": "koharune-ami/style_vectors.npy",
+      "size": 6272,
+      "sha256": "867527952ff45b6621fe18b8b51728c29abe3aeb80b74e06f235df71aa82ae5d",
+      "pickle": false
+    },
+    "KittenML/kitten-tts-2-mini/kitten_tts_2_mini.onnx": {
+      "repo": "KittenML/kitten-tts-2-mini",
+      "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
+      "path": "kitten_tts_2_mini.onnx",
+      "size": 82711386,
+      "sha256": "fa821c1cdd8f7fbfdbd5d1cae0a767673871d62696b85af7db059a9bd26b42d2",
+      "pickle": false
+    },
+    "KittenML/kitten-tts-2-mini/vocab.json": {
+      "repo": "KittenML/kitten-tts-2-mini",
+      "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
+      "path": "vocab.json",
+      "size": 1324,
+      "sha256": "b007200ac2a7973ac25c509f8346815076b9d9f33758cb0bfe4de99e2f58f851",
+      "pickle": false
+    },
+    "KittenML/kitten-tts-2-mini/voices_ja.npz": {
+      "repo": "KittenML/kitten-tts-2-mini",
+      "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
+      "path": "voices_ja.npz",
+      "size": 2612432,
+      "sha256": "17293773d30660c39120541586451aa66c0a8e8b58590e38381e22dc1bf6d271",
+      "pickle": false
+    },
+    "KittenML/kitten-tts-2-mini/config.json": {
+      "repo": "KittenML/kitten-tts-2-mini",
+      "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
+      "path": "config.json",
+      "size": 18475,
+      "sha256": "fb960637bf495a6cd363044ca4fb5d358cb7eba7fb3eb233c1914455f64e72fa",
+      "pickle": false
+    },
+    "dropbox-dash/faster-whisper-large-v3-turbo/model.bin": {
+      "repo": "dropbox-dash/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "path": "model.bin",
+      "size": 1617884929,
+      "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+      "pickle": false
+    },
+    "dropbox-dash/faster-whisper-large-v3-turbo/tokenizer.json": {
+      "repo": "dropbox-dash/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "path": "tokenizer.json",
+      "size": 2710337,
+      "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+      "pickle": false
+    },
+    "dropbox-dash/faster-whisper-large-v3-turbo/vocabulary.json": {
+      "repo": "dropbox-dash/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "path": "vocabulary.json",
+      "size": 1068114,
+      "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1",
+      "pickle": false
+    },
+    "dropbox-dash/faster-whisper-large-v3-turbo/config.json": {
+      "repo": "dropbox-dash/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "path": "config.json",
+      "size": 2263,
+      "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e",
+      "pickle": false
+    },
+    "dropbox-dash/faster-whisper-large-v3-turbo/preprocessor_config.json": {
+      "repo": "dropbox-dash/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "path": "preprocessor_config.json",
+      "size": 340,
+      "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "pickle": false
+    },
+    "Systran/faster-whisper-large-v2/vocabulary.txt": {
+      "repo": "Systran/faster-whisper-large-v2",
+      "revision": "f0fe81560cb8b68660e564f55dd99207059c092e",
+      "path": "vocabulary.txt",
+      "size": 459861,
+      "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "pickle": false
+    },
+    "Systran/faster-whisper-large-v2/config.json": {
+      "repo": "Systran/faster-whisper-large-v2",
+      "revision": "f0fe81560cb8b68660e564f55dd99207059c092e",
+      "path": "config.json",
+      "size": 2796,
+      "sha256": "d86b7a7664a12559d644aa210a32ce9a7e03913e794b7ea4fb7182de69e273a7",
+      "pickle": false
+    },
+    "Systran/faster-whisper-large-v2/tokenizer.json": {
+      "repo": "Systran/faster-whisper-large-v2",
+      "revision": "f0fe81560cb8b68660e564f55dd99207059c092e",
+      "path": "tokenizer.json",
+      "size": 2203239,
+      "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "pickle": false
+    },
+    "Systran/faster-whisper-large-v2/model.bin": {
+      "repo": "Systran/faster-whisper-large-v2",
+      "revision": "f0fe81560cb8b68660e564f55dd99207059c092e",
+      "path": "model.bin",
+      "size": 3086912962,
+      "sha256": "bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a",
+      "pickle": false
+    },
+    "Systran/faster-whisper-small/vocabulary.txt": {
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "path": "vocabulary.txt",
+      "size": 459861,
+      "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "pickle": false
+    },
+    "Systran/faster-whisper-small/config.json": {
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "path": "config.json",
+      "size": 2370,
+      "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "pickle": false
+    },
+    "Systran/faster-whisper-small/tokenizer.json": {
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "path": "tokenizer.json",
+      "size": 2203239,
+      "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "pickle": false
+    },
+    "Systran/faster-whisper-small/model.bin": {
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "path": "model.bin",
+      "size": 483546902,
+      "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "pickle": false
+    },
+    "open-jtalk": {
+      "url": "https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz",
+      "version": "v1.11.1",
+      "path": "open_jtalk.tar.gz",
+      "storage": "open-jtalk/v1.11.1/open_jtalk.tar.gz",
+      "size": 23646843,
+      "sha256": "fe6ba0e43542cef98339abdffd903e062008ea170b04e7e2a35da805902f382a",
+      "extract": "open-jtalk/v1.11.1/dictionary",
+      "archive_prefix": "open_jtalk_dic_utf_8-1.11",
+      "members": [
+        {
+          "path": "matrix.bin",
+          "size": 3792262,
+          "sha256": "62fd16b4f64c851d5dc352ef0d5740c5fc83ddc7c203b2b0b1fc5271969a14ce"
+        },
+        {
+          "path": "char.bin",
+          "size": 262496,
+          "sha256": "888ee94c5a8a7a26d24ab3f1b7155441351954fd51ea06b4a2f78bd742492b2f"
+        },
+        {
+          "path": "sys.dic",
+          "size": 103073776,
+          "sha256": "ca57d9029691a70a5dfb99afc2844180256161d7130da65b1a867510e129b9a6"
+        },
+        {
+          "path": "unk.dic",
+          "size": 5690,
+          "sha256": "ce97851ecda075914fa3ffe7294a1ab34ee4f6d56ba6bf9197d74143b5dffbfe"
+        }
+      ]
+    },
+    "vad": {
+      "url": "https://raw.githubusercontent.com/snakers4/silero-vad/7e30209a3e901f9842f81b225f3e93d8199902b1/src/silero_vad/data/silero_vad.onnx",
+      "version": "silero-vad v6.2.1 (コミット 7e30209a3e901f9842f81b225f3e93d8199902b1)",
+      "path": "silero_vad.onnx",
+      "storage": "vad/silero-vad-6.2.1/silero_vad.onnx",
+      "size": 2327524,
+      "sha256": "1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3",
+      "pickle": false
+    },
+    "vv-dic": {
+      "path": "dic.tgz",
+      "url": "https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz",
+      "sha256": "fe6ba0e43542cef98339abdffd903e062008ea170b04e7e2a35da805902f382a",
+      "size": 23646843,
+      "storage": "voicevox/archives/dic.tgz",
+      "extract": "voicevox/dic",
+      "archive_prefix": "open_jtalk_dic_utf_8-1.11",
+      "members": [
+        {
+          "path": "matrix.bin",
+          "size": 3792262,
+          "sha256": "62fd16b4f64c851d5dc352ef0d5740c5fc83ddc7c203b2b0b1fc5271969a14ce"
+        },
+        {
+          "path": "right-id.def",
+          "size": 77672,
+          "sha256": "db1adac8a7f9e5854cd82ea044c85115249206c8181b9d88cf92ae2ee5e87b84"
+        },
+        {
+          "path": "pos-id.def",
+          "size": 1923,
+          "sha256": "3460aa742053085af47cdfc889a1e0e6f557e89b406e501ba81c9ccc286de0c7"
+        },
+        {
+          "path": "COPYING",
+          "size": 5865,
+          "sha256": "f4eca42ebd930e2c6e57fca58319d989bebcd1510cb7714b149c50f5425135ea"
+        },
+        {
+          "path": "rewrite.def",
+          "size": 7457,
+          "sha256": "7f7c8dfbfe24092e8a149a9b6e0a3a7f1c2cf37d6c3dc29d1cccc6c004da9c1c"
+        },
+        {
+          "path": "left-id.def",
+          "size": 77672,
+          "sha256": "db1adac8a7f9e5854cd82ea044c85115249206c8181b9d88cf92ae2ee5e87b84"
+        },
+        {
+          "path": "sys.dic",
+          "size": 103073776,
+          "sha256": "ca57d9029691a70a5dfb99afc2844180256161d7130da65b1a867510e129b9a6"
+        },
+        {
+          "path": "char.bin",
+          "size": 262496,
+          "sha256": "888ee94c5a8a7a26d24ab3f1b7155441351954fd51ea06b4a2f78bd742492b2f"
+        },
+        {
+          "path": "unk.dic",
+          "size": 5690,
+          "sha256": "ce97851ecda075914fa3ffe7294a1ab34ee4f6d56ba6bf9197d74143b5dffbfe"
+        }
+      ],
+      "atomic_extract": true
+    },
+    "vv-ort-linux": {
+      "path": "ort.tgz",
+      "url": "https://github.com/VOICEVOX/onnxruntime-builder/releases/download/voicevox_onnxruntime-1.17.3/voicevox_onnxruntime-linux-x64-1.17.3.tgz",
+      "sha256": "72b5287fdd48dc833a9929f6e9e3826e793b54ce1202181be93f63823a222f58",
+      "size": 6765720,
+      "storage": "voicevox/archives/ort.tgz",
+      "extract": "voicevox/ort-linux",
+      "archive_prefix": "voicevox_onnxruntime-linux-x64-1.17.3",
+      "members": [
+        {
+          "path": "TERMS.txt",
+          "size": 938,
+          "sha256": "9ee435c032bdbbde8b38e3bc37204db8c0ac60d1ad082da62eb66b7c72fd7823"
+        },
+        {
+          "path": "lib/libvoicevox_onnxruntime.so.1.17.3",
+          "size": 18219584,
+          "sha256": "2ebafae642d0b62efe8562d1ee6037ff6a29e8f6e996b4a444bfd777d8c0c3ba"
+        },
+        {
+          "path": "GIT_COMMIT_ID",
+          "size": 41,
+          "sha256": "ad313dc8339d40d1bee42399fa0f3d7f965937afe406dd0b39efe49fec0706d1"
+        },
+        {
+          "path": "VERSION_NUMBER",
+          "size": 7,
+          "sha256": "ed4dd3b60b045eae70d1d05fd4eee8efc29ea5424aae085342126356c7019526"
+        },
+        {
+          "path": "third-party-notices.html",
+          "size": 414249,
+          "sha256": "e756df84ed8a870d1081ad352ce50ae244ae6ad596704ec5de8597eb1f9b25e4"
+        }
+      ],
+      "atomic_extract": true
+    },
+    "vv-ort-win": {
+      "path": "ort-win.tgz",
+      "url": "https://github.com/VOICEVOX/onnxruntime-builder/releases/download/voicevox_onnxruntime-1.17.3/voicevox_onnxruntime-win-x64-1.17.3.tgz",
+      "sha256": "32b07e7c6c59030434b54eb0255912510942faf193c7a14e0e1a168db5796265",
+      "size": 4650448,
+      "storage": "voicevox/archives/ort-win.tgz",
+      "extract": "voicevox/ort-win",
+      "archive_prefix": "voicevox_onnxruntime-win-x64-1.17.3",
+      "members": [
+        {
+          "path": "GIT_COMMIT_ID",
+          "size": 41,
+          "sha256": "ad313dc8339d40d1bee42399fa0f3d7f965937afe406dd0b39efe49fec0706d1"
+        },
+        {
+          "path": "lib/voicevox_onnxruntime.dll",
+          "size": 12312440,
+          "sha256": "fb8359e8a4db0902bb3bd54730f49503402cf515d5356430230b9e4758cec05d"
+        },
+        {
+          "path": "lib/voicevox_onnxruntime.lib",
+          "size": 2328,
+          "sha256": "97205630fd395f177a057930bf8edd1e07eb5c4fc30f46add59a4295711d69e1"
+        },
+        {
+          "path": "TERMS.txt",
+          "size": 960,
+          "sha256": "e8bf34f85e46d8ac5b8928bcb0f1461235eaed55bb70b6e01add242c52ec11d3"
+        },
+        {
+          "path": "third-party-notices.html",
+          "size": 420920,
+          "sha256": "314ec6c25299b751e92fb89509504c84652e102e8650806295cac257abf8593d"
+        },
+        {
+          "path": "VERSION_NUMBER",
+          "size": 8,
+          "sha256": "fcda4effa3310a307cd1de162f9b819ca703898159f8af2ac488594183aad0c6"
+        }
+      ],
+      "atomic_extract": true
+    },
+    "vv-0": {
+      "path": "0.vvm",
+      "url": "https://github.com/VOICEVOX/voicevox_vvm/releases/download/0.17.1/0.vvm",
+      "size": 59308488,
+      "sha256": "ecd35374d4182cd883cba5040376f7f888cc6ba248b1c2f4cea07cdb34bb1318",
+      "storage": "voicevox/models/0.vvm"
+    },
+    "vv-1": {
+      "path": "1.vvm",
+      "url": "https://github.com/VOICEVOX/voicevox_vvm/releases/download/0.17.1/1.vvm",
+      "size": 60571189,
+      "sha256": "e16ffb6fc3e13e1be4ebc3831cc39df019cbac96b28bbed7653a4bb51c4d7d5d",
+      "storage": "voicevox/models/1.vvm"
+    },
+    "vv-2": {
+      "path": "2.vvm",
+      "url": "https://github.com/VOICEVOX/voicevox_vvm/releases/download/0.17.1/2.vvm",
+      "size": 59308683,
+      "sha256": "2eb9a67e3bce09a7f209eb21a56926fa94476352b6ce874c9acd8f465871a4f4",
+      "storage": "voicevox/models/2.vvm"
+    },
+    "vv-n0": {
+      "path": "n0.vvm",
+      "url": "https://github.com/VOICEVOX/voicevox_vvm/releases/download/0.17.1/n0.vvm",
+      "size": 75175864,
+      "sha256": "f9793559a0ecad1622c15e68674860d7d00ce2736cf02b3f46b083e989c74ec7",
+      "storage": "voicevox/models/n0.vvm"
+    }
+  },
+  "models": {
+    "calm": [
+      "Aratako/Irodori-TTS-500M-v3/model.safetensors",
+      "Aratako/Semantic-DACVAE-Japanese-32dim/weights.pth",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_m_0.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/enc_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/hparams.yaml",
+      "llm-jp/llm-jp-3-150m/tokenizer.json",
+      "llm-jp/llm-jp-3-150m/special_tokens_map.json",
+      "llm-jp/llm-jp-3-150m/tokenizer_config.json",
+      "不明/calm.wav"
+    ],
+    "bright": [
+      "Aratako/Irodori-TTS-500M-v3/model.safetensors",
+      "Aratako/Semantic-DACVAE-Japanese-32dim/weights.pth",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_m_0.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/enc_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/hparams.yaml",
+      "llm-jp/llm-jp-3-150m/tokenizer.json",
+      "llm-jp/llm-jp-3-150m/special_tokens_map.json",
+      "llm-jp/llm-jp-3-150m/tokenizer_config.json",
+      "不明/bright.wav"
+    ],
+    "sun": [
+      "summerAIO/Irodori-TTS-v4.1-Small-SUN/model.safetensors",
+      "Aratako/Semantic-DACVAE-Japanese-32dim/weights.pth",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_m_0.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/enc_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/hparams.yaml",
+      "sbintuitions/modernbert-ja-310m/config.json",
+      "sbintuitions/modernbert-ja-310m/special_tokens_map.json",
+      "sbintuitions/modernbert-ja-310m/tokenizer.json",
+      "sbintuitions/modernbert-ja-310m/tokenizer_config.json",
+      "不明/calm.wav"
+    ],
+    "luna": [
+      "summerAIO/Irodori-TTS-v4.1-Small-LUNA/model.safetensors",
+      "Aratako/Semantic-DACVAE-Japanese-32dim/weights.pth",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/dec_m_0.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/enc_c.ckpt",
+      "sony/silentcipher/44_1_khz/73999_iteration/hparams.yaml",
+      "sbintuitions/modernbert-ja-310m/config.json",
+      "sbintuitions/modernbert-ja-310m/special_tokens_map.json",
+      "sbintuitions/modernbert-ja-310m/tokenizer.json",
+      "sbintuitions/modernbert-ja-310m/tokenizer_config.json",
+      "不明/calm.wav"
+    ],
+    "sbv2": [
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/model.safetensors",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/config.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/vocab.txt",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/special_tokens_map.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer_config.json",
+      "litagin/sbv2_amitaro/amitaro/amitaro.safetensors",
+      "litagin/sbv2_amitaro/amitaro/config.json",
+      "litagin/sbv2_amitaro/amitaro/style_vectors.npy",
+      "open-jtalk"
+    ],
+    "f1": [
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/model.safetensors",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/config.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/vocab.txt",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/special_tokens_map.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer_config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-F1-jp/jvnv-F1-jp_e160_s14000.safetensors",
+      "litagin/style_bert_vits2_jvnv/jvnv-F1-jp/config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-F1-jp/style_vectors.npy",
+      "open-jtalk"
+    ],
+    "f2": [
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/model.safetensors",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/config.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/vocab.txt",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/special_tokens_map.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer_config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-F2-jp/jvnv-F2_e166_s20000.safetensors",
+      "litagin/style_bert_vits2_jvnv/jvnv-F2-jp/config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-F2-jp/style_vectors.npy",
+      "open-jtalk"
+    ],
+    "m1": [
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/model.safetensors",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/config.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/vocab.txt",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/special_tokens_map.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer_config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-M1-jp/jvnv-M1-jp_e158_s14000.safetensors",
+      "litagin/style_bert_vits2_jvnv/jvnv-M1-jp/config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-M1-jp/style_vectors.npy",
+      "open-jtalk"
+    ],
+    "m2": [
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/model.safetensors",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/config.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/vocab.txt",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/special_tokens_map.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer_config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-M2-jp/jvnv-M2-jp_e159_s17000.safetensors",
+      "litagin/style_bert_vits2_jvnv/jvnv-M2-jp/config.json",
+      "litagin/style_bert_vits2_jvnv/jvnv-M2-jp/style_vectors.npy",
+      "open-jtalk"
+    ],
+    "ami": [
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/model.safetensors",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/config.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/vocab.txt",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/special_tokens_map.json",
+      "ku-nlp/deberta-v2-large-japanese-char-wwm/tokenizer_config.json",
+      "litagin/sbv2_koharune_ami/koharune-ami/koharune-ami.safetensors",
+      "litagin/sbv2_koharune_ami/koharune-ami/config.json",
+      "litagin/sbv2_koharune_ami/koharune-ami/style_vectors.npy",
+      "open-jtalk"
+    ],
+    "sakura": [
+      "KittenML/kitten-tts-2-mini/kitten_tts_2_mini.onnx",
+      "KittenML/kitten-tts-2-mini/vocab.json",
+      "KittenML/kitten-tts-2-mini/voices_ja.npz",
+      "KittenML/kitten-tts-2-mini/config.json",
+      "open-jtalk"
+    ],
+    "haruka": [
+      "KittenML/kitten-tts-2-mini/kitten_tts_2_mini.onnx",
+      "KittenML/kitten-tts-2-mini/vocab.json",
+      "KittenML/kitten-tts-2-mini/voices_ja.npz",
+      "KittenML/kitten-tts-2-mini/config.json",
+      "open-jtalk"
+    ],
+    "yuki": [
+      "KittenML/kitten-tts-2-mini/kitten_tts_2_mini.onnx",
+      "KittenML/kitten-tts-2-mini/vocab.json",
+      "KittenML/kitten-tts-2-mini/voices_ja.npz",
+      "KittenML/kitten-tts-2-mini/config.json",
+      "open-jtalk"
+    ],
+    "aoi": [
+      "KittenML/kitten-tts-2-mini/kitten_tts_2_mini.onnx",
+      "KittenML/kitten-tts-2-mini/vocab.json",
+      "KittenML/kitten-tts-2-mini/voices_ja.npz",
+      "KittenML/kitten-tts-2-mini/config.json",
+      "open-jtalk"
+    ],
+    "haruto": [
+      "KittenML/kitten-tts-2-mini/kitten_tts_2_mini.onnx",
+      "KittenML/kitten-tts-2-mini/vocab.json",
+      "KittenML/kitten-tts-2-mini/voices_ja.npz",
+      "KittenML/kitten-tts-2-mini/config.json",
+      "open-jtalk"
+    ],
+    "large-v3-turbo": [
+      "dropbox-dash/faster-whisper-large-v3-turbo/model.bin",
+      "dropbox-dash/faster-whisper-large-v3-turbo/tokenizer.json",
+      "dropbox-dash/faster-whisper-large-v3-turbo/vocabulary.json",
+      "dropbox-dash/faster-whisper-large-v3-turbo/config.json",
+      "dropbox-dash/faster-whisper-large-v3-turbo/preprocessor_config.json",
+      "vad"
+    ],
+    "large-v2": [
+      "Systran/faster-whisper-large-v2/vocabulary.txt",
+      "Systran/faster-whisper-large-v2/config.json",
+      "Systran/faster-whisper-large-v2/tokenizer.json",
+      "Systran/faster-whisper-large-v2/model.bin",
+      "vad"
+    ],
+    "small": [
+      "Systran/faster-whisper-small/vocabulary.txt",
+      "Systran/faster-whisper-small/config.json",
+      "Systran/faster-whisper-small/tokenizer.json",
+      "Systran/faster-whisper-small/model.bin",
+      "vad"
+    ],
+    "nemo1": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo2": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo3": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo4": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo5": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo6": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo-m1": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo-m2": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "nemo-m3": [
+      "vv-n0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "zundamon": [
+      "vv-0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "metan": [
+      "vv-0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "tsumugi": [
+      "vv-0",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "sora": [
+      "vv-2",
+      "vv-dic",
+      "vv-ort-linux"
+    ],
+    "himari": [
+      "vv-1",
+      "vv-dic",
+      "vv-ort-linux"
+    ]
+  },
+  "incomplete": {}
+}

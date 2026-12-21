@@ -1,0 +1,84 @@
+diff --git a/irodori_tts/inference_runtime.py b/irodori_tts/inference_runtime.py
+index 766a339..df863af 100644
+--- a/irodori_tts/inference_runtime.py
++++ b/irodori_tts/inference_runtime.py
+@@ -402,8 +402,8 @@ def resolve_runtime_dtype(*, precision: str, device: torch.device) -> torch.dtyp
+     if mode == "fp32":
+         return torch.float32
+     if mode == "bf16":
+-        if device.type not in ("cuda", "xpu"):
+-            raise ValueError("precision='bf16' currently requires CUDA or XPU device.")
++        if device.type not in ("cuda", "xpu", "cpu"):  # team_speed: allow CPU bf16 (AMX)
++            raise ValueError("precision='bf16' currently requires CUDA, XPU or CPU device.")
+         return torch.bfloat16
+     raise ValueError(f"Unsupported precision={precision!r}. Expected one of: fp32, bf16.")
+ 
+diff --git a/irodori_tts/meanflow.py b/irodori_tts/meanflow.py
+index 76cb33e..fb3c536 100644
+--- a/irodori_tts/meanflow.py
++++ b/irodori_tts/meanflow.py
+@@ -550,7 +550,7 @@ def sample_euler_meanflow(
+         t_vec = t_value.expand(batch_size)
+         delta = (t_value - next_value).expand(batch_size)
+         velocity = model.forward_with_encoded_conditions(
+-            x_t=x_t,
++            x_t=x_t.to(dtype),  # team_speed: fp32 ODE state
+             t=t_vec,
+             delta_t=delta,
+             text_state=encoded.text_state,
+@@ -562,5 +562,5 @@ def sample_euler_meanflow(
+             latent_mask=latent_mask,
+             context_kv_cache=context_kv_cache,
+         )
+-        x_t = x_t + velocity * (next_value - t_value)
++        x_t = x_t + velocity.float() * (next_value - t_value)
+     return x_t
+diff --git a/irodori_tts/rf.py b/irodori_tts/rf.py
+index e0fdfd8..51d4433 100644
+--- a/irodori_tts/rf.py
++++ b/irodori_tts/rf.py
+@@ -24,7 +24,8 @@ def draw_initial_noise(
+     dtype: torch.dtype,
+ ) -> tuple[torch.Tensor, torch.Generator, torch.device]:
+     rng, rng_device = _make_rng(seed=seed, device=device)
+-    noise = torch.randn(shape, device=rng_device, dtype=dtype, generator=rng)
++    # team_speed: always draw/keep the ODE state in fp32 (identical noise for any model dtype)
++    noise = torch.randn(shape, device=rng_device, dtype=torch.float32, generator=rng)
+     if rng_device != device:
+         noise = noise.to(device=device)
+     return noise, rng, rng_device
+@@ -176,7 +177,7 @@ def sample_euler_rf_cfg(
+             seed, (batch_size, sequence_length, latent_dim), device=device, dtype=dtype
+         )
+     else:
+-        x_t = initial_noise.to(device=device, dtype=dtype)
++        x_t = initial_noise.to(device=device, dtype=torch.float32)
+     if truncation_factor is not None:
+         x_t = x_t * float(truncation_factor)
+ 
+@@ -481,7 +482,7 @@ def sample_euler_rf_cfg(
+     for i in range(num_steps):
+         t = t_schedule[i]
+         t_next = t_schedule[i + 1]
+-        tt = torch.full((batch_size,), t, device=device, dtype=dtype)
++        tt = torch.full((batch_size,), t, device=device, dtype=torch.float32)  # team_speed: fp32 timestep
+ 
+         use_cfg = bool(enabled_cfg_names) and (cfg_min_t <= t.item() <= cfg_max_t)
+         if use_cfg:
+@@ -500,7 +501,7 @@ def sample_euler_rf_cfg(
+                     latent_mask=latent_mask_cfg,
+                     context_kv_cache=context_kv_cfg,
+                 )
+-                chunks = v_out.chunk(cfg_batch_mult, dim=0)
++                chunks = v_out.float().chunk(cfg_batch_mult, dim=0)  # team_speed: fp32 CFG combine
+                 v = chunks[0]
+                 for name, chunk in zip(independent_names[1:], chunks[1:], strict=True):
+                     v = v + cfg_scales[name] * (chunks[0] - chunk)
+@@ -606,6 +607,6 @@ def sample_euler_rf_cfg(
+                 )
+             speaker_kv_active = False
+ 
+-        x_t = x_t + v * (t_next - t)
++        x_t = x_t + v.float() * (t_next - t)
+ 
+     return x_t
